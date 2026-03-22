@@ -1,0 +1,32 @@
+[
+  {
+    "name": "codex",
+    "badge": "CODEX",
+    "dir": "/Users/weifengchen/Library/Mobile Documents/com~apple~CloudDocs/软件工厂",
+    "llm_cmd": "codex",
+    "title_delay": 5,
+    "heartbeat": true,
+    "heartbeat_interval": 5,
+    "memory": true
+  },
+  {
+    "name": "gemini",
+    "badge": "GEMINI",
+    "dir": "/Users/weifengchen/Library/Mobile Documents/com~apple~CloudDocs/软件工厂",
+    "llm_cmd": "gemini",
+    "title_delay": 5,
+    "heartbeat": true,
+    "heartbeat_interval": 5,
+    "memory": true
+  },
+  {
+    "name": "claude",
+    "badge": "CLAUDE",
+    "dir": "/Users/weifengchen/Library/Mobile Documents/com~apple~CloudDocs/软件工厂",
+    "llm_cmd": "claude",
+    "title_delay": 5,
+    "heartbeat": true,
+    "heartbeat_interval": 5,
+    "memory": true
+  }
+]

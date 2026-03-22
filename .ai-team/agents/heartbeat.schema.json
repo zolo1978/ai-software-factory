@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Agent Heartbeat",
+  "description": "Agent 心跳数据格式定义",
+  "type": "object",
+  "required": ["agent", "timestamp", "status"],
+  "properties": {
+    "agent": {
+      "type": "string",
+      "description": "Agent 名称，如 gemini, codex, claude-worker",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 时间戳"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["idle", "working", "waiting", "stuck", "offline"],
+      "description": "Agent 状态"
+    },
+    "current_task": {
+      "type": "string",
+      "description": "当前任务 ID"
+    },
+    "progress": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "任务进度百分比"
+    },
+    "last_output": {
+      "type": "string",
+      "maxLength": 200,
+      "description": "最后输出摘要"
+    },
+    "needs_help": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否需要帮助"
+    },
+    "help_request": {
+      "type": ["string", "null"],
+      "description": "帮助请求详情"
+    }
+  }
+}

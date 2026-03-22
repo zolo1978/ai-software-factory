@@ -1,0 +1,11 @@
+[
+  {
+    "name": "codex",
+    "badge": "CODEX",
+    "dir": "/Users/weifengchen/Library/Mobile Documents/com~apple~CloudDocs/软件工厂",
+    "llm_cmd": "codex",
+    "title_delay": 8,
+    "heartbeat": true,
+    "heartbeat_interval": 5
+  }
+]

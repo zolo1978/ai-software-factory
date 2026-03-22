@@ -1,0 +1,25 @@
+# Logs
+logs/*.log
+
+# Heartbeat files
+.ai-team/agents/*/heartbeat.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Sensitive
+.env
+*.key
